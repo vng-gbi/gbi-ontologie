@@ -10,3 +10,5 @@ De GBI-ontologie Inkomen beschrijft de concepten, relaties en regels die een rol
 Waar mogelijk gebruikt de ontologie concepten uit bestaande standaarden, zoals het SGR, RGBZ en RSGB. Daardoor sluit de gegevensuitwisseling aan op componenten die al op deze standaarden zijn gebaseerd. De ontologie en de koppelvlakspecificaties volgen de principes van Common Ground.
 
 In 2023 stelde het College van Dienstverleningszaken de ontologie vast als standaard met het regime **‘pas toe of leg uit’**.
+
+https://vngr-gbi.gitlab.io/ontologie-inkomen-werkversie/
